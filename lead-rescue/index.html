@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lead Rescue by Growth Plus — Stop Losing Roofing Jobs to Slow Follow-Up</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6d0f1d;--maroon2:#8c1626;--ink:#141114;--muted:#5c565b;--bg:#fff;--soft:#faf4f4;--line:#ead9db}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.proto{background:var(--ink);color:#fff;text-align:center;font-size:12px;letter-spacing:.14em;padding:8px 12px;text-transform:uppercase;font-weight:700}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:850;font-size:26px;letter-spacing:-.02em}
+.logo span{color:var(--maroon2)}
+.logo small{display:block;font-family:'Plus Jakarta Sans';font-size:10px;letter-spacing:.28em;color:var(--muted);font-weight:700}
+.navcta{background:var(--maroon);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:999px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:44px 0 64px;align-items:center}
+.eyebrow{display:inline-block;background:var(--soft);color:var(--maroon);border:1px solid var(--line);font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:20px}
+h1{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:850;font-size:clamp(38px,5.2vw,62px);line-height:.98;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--maroon2)}
+.sub{font-size:18px;color:var(--muted);margin:22px 0 28px;max-width:540px}
+.cta{display:inline-block;background:var(--maroon);color:#fff;text-decoration:none;font-weight:800;padding:16px 28px;border-radius:999px;font-size:16px}
+.cta2{display:inline-block;color:var(--maroon);font-weight:800;padding:16px 10px;text-decoration:none}
+.proof{margin-top:22px;font-size:14px;color:var(--muted);font-weight:600}
+.proof b{color:var(--ink)}
+.calc{background:var(--ink);color:#fff;border-radius:24px;padding:30px;box-shadow:0 30px 60px rgba(109,15,29,.22)}
+.calc h2{font-family:'Archivo';font-stretch:115%;font-size:24px;line-height:1.1;margin-bottom:6px}
+.calc p{color:#cfc6ca;font-size:14px;margin-bottom:20px}
+.field{margin-bottom:16px}
+.field label{display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#e8dde0;margin-bottom:8px}
+.field label output{color:#fff;font-size:15px}
+input[type=range]{width:100%;accent-color:#c72c43;height:28px}
+.result{background:var(--maroon);border-radius:16px;padding:20px;margin-top:20px}
+.result .lbl{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#f3cdd3}
+.result .big{font-family:'Archivo';font-stretch:120%;font-weight:850;font-size:42px;line-height:1.05}
+.result .small{font-size:14px;color:#f7e3e6}
+.note{font-size:11px;color:#9b8f94;margin-top:12px}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.stat b{font-family:'Archivo';font-stretch:120%;font-size:38px;color:var(--maroon);display:block;line-height:1}
+.stat span{color:var(--muted);font-size:14px;font-weight:600}
+section{padding:70px 0}
+h2.sec{font-family:'Archivo';font-stretch:118%;font-weight:850;font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;line-height:1.02;max-width:720px}
+.secsub{color:var(--muted);font-size:17px;margin:14px 0 38px;max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:20px;padding:28px;background:#fff}
+.card .num{width:40px;height:40px;border-radius:50%;background:var(--maroon);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:850;margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.compare{background:var(--soft)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vs .card{padding:32px}
+.vs .price{font-family:'Archivo';font-stretch:120%;font-weight:850;font-size:40px}
+.vs ul{list-style:none;margin-top:16px}
+.vs li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted);font-weight:600}
+.vs li b{color:var(--ink)}
+.ours{border:2px solid var(--maroon)}
+.tag{display:inline-block;background:var(--maroon);color:#fff;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:14px}
+.pricing{text-align:center}
+.pricecard{max-width:560px;margin:0 auto;border:2px solid var(--maroon);border-radius:26px;padding:40px 34px}
+.pricecard .amount{font-family:'Archivo';font-stretch:122%;font-weight:850;font-size:72px;line-height:1;color:var(--maroon)}
+.pricecard .per{color:var(--muted);font-weight:700}
+.pricecard ul{list-style:none;text-align:left;margin:26px 0}
+.pricecard li{padding:9px 0;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-top:1px solid var(--line);padding:20px 0}
+.faq summary{font-weight:800;font-size:17px;cursor:pointer}
+.faq p{color:var(--muted);margin-top:10px;font-size:15px}
+.apply{background:var(--maroon);color:#fff;border-radius:28px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.apply h2{font-family:'Archivo';font-stretch:118%;font-weight:850;font-size:38px;line-height:1.02}
+.apply p{color:#f3d7db;margin-top:14px}
+form{display:grid;gap:12px}
+form input{padding:15px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;width:100%}
+form button{background:var(--ink);color:#fff;border:none;padding:16px;border-radius:999px;font:inherit;font-weight:800;cursor:pointer;font-size:16px}
+#formmsg{font-size:14px;font-weight:700;color:#ffe1e5;min-height:20px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:70px}
+@media(max-width:860px){.hero,.vs,.apply{grid-template-columns:1fr}.cards,.stats .wrap{grid-template-columns:1fr}.apply{padding:32px 24px}nav .navcta{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">growth<span>+</span><small>LEAD RESCUE FOR ROOFERS</small></div>
+  <a class="navcta" href="#apply">Apply for founding pilot</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <span class="eyebrow">Built for roofing companies</span>
+    <h1>Stop losing roofing jobs to <em>slow follow-up.</em></h1>
+    <p class="sub">Lead Rescue alerts you the second a new lead comes in, replies to the homeowner instantly, and follows up every unsold estimate — so the job goes to you, not the roofer who answered first.</p>
+    <a class="cta" href="#calculator">Calculate my leak</a>
+    <a class="cta2" href="#how">See how it works ↓</a>
+    <p class="proof"><b>Done-for-you setup.</b> No contract. No new software to learn.</p>
+  </div>
+
+  <div class="calc" id="calculator">
+    <h2>Estimate Leak Calculator</h2>
+    <p>Move the sliders. See what slow follow-up may already be costing you.</p>
+    <div class="field"><label>Leads per month <output id="oLeads">40</output></label>
+      <input type="range" id="leads" min="5" max="200" value="40"></div>
+    <div class="field"><label>Average job value <output id="oJob">$12,000</output></label>
+      <input type="range" id="job" min="2000" max="40000" step="500" value="12000"></div>
+    <div class="field"><label>Leads answered late / never followed up <output id="oMiss">25%</output></label>
+      <input type="range" id="miss" min="5" max="70" value="25"></div>
+    <div class="field"><label>Your close rate <output id="oClose">25%</output></label>
+      <input type="range" id="close" min="5" max="60" value="25"></div>
+    <div class="result">
+      <div class="lbl">Revenue leaking every month</div>
+      <div class="big" id="lostMo">$30,000</div>
+      <div class="small" id="lostYr">≈ $360,000 a year · about 2.5 jobs a month</div>
+      <div class="small" id="recover" style="margin-top:8px;font-weight:800;color:#fff">Recovering just 30% of that = $9,000/mo</div>
+    </div>
+    <p class="note">Estimate only, based on your numbers. Not a guarantee of results.</p>
+  </div>
+</header>
+</div>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>1 in 4</b><span>home-service calls go unanswered</span></div>
+  <div class="stat"><b>5 min</b><span>response window before lead value falls off a cliff</span></div>
+  <div class="stat"><b>16%</b><span>of roofers follow up unsold estimates the same day</span></div>
+</div></div>
+
+<section id="how"><div class="wrap">
+  <h2 class="sec">Three leaks. One system that plugs them.</h2>
+  <p class="secsub">You stay on the roof. Lead Rescue watches your leads.</p>
+  <div class="cards">
+    <div class="card"><div class="num">1</div><h3>Instant lead alert + reply</h3>
+      <p>Website form or Facebook ad lead comes in — you get alerted immediately, and the homeowner gets a professional reply in under a minute. First to respond usually wins.</p></div>
+    <div class="card"><div class="num">2</div><h3>Unsold estimate follow-up</h3>
+      <p>Sent a quote and heard nothing? A fixed follow-up sequence keeps you in front of the homeowner, and reminds you exactly who to call today.</p></div>
+    <div class="card"><div class="num">3</div><h3>Google reviews on autopilot</h3>
+      <p>Job done — the customer gets a review request with your link and QR code. More reviews, more calls, without you asking awkwardly in person.</p></div>
+  </div>
+</div></section>
+
+<section class="compare"><div class="wrap">
+  <h2 class="sec">Enterprise tools were not built for a 3-truck roofer.</h2>
+  <p class="secsub">Big platforms charge big-platform prices and lock you into annual contracts. We built the opposite.</p>
+  <div class="vs">
+    <div class="card"><div class="price">$399<span style="font-size:18px;color:var(--muted)">/mo</span></div>
+      <ul>
+        <li><b>Big all-in-one platforms</b> — reported pricing</li>
+        <li>12-month contract, auto-renewing</li>
+        <li>Built for every industry, mastered for none</li>
+        <li>You set it up. You learn it. You maintain it.</li>
+      </ul></div>
+    <div class="card ours"><span class="tag">Lead Rescue</span>
+      <div class="price" style="color:var(--maroon)">$79<span style="font-size:18px;color:var(--muted)">/mo</span></div>
+      <ul>
+        <li><b>Roofing-only</b> templates and follow-up scripts</li>
+        <li>Month-to-month. Cancel anytime.</li>
+        <li>We set everything up for you</li>
+        <li>One recovered job pays for years of the tool</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section class="pricing"><div class="wrap">
+  <h2 class="sec" style="margin:0 auto">Founding pilot pricing</h2>
+  <p class="secsub" style="margin-left:auto;margin-right:auto">First 5 roofing companies only, in exchange for honest feedback.</p>
+  <div class="pricecard">
+    <div class="amount">$49</div>
+    <div class="per">per month, locked for founding members · then $79</div>
+    <ul>
+      <li>✓ Instant lead alerts + auto-reply</li>
+      <li>✓ Unsold estimate follow-up sequence</li>
+      <li>✓ Google review requests + QR code</li>
+      <li>✓ Weekly lead summary report</li>
+      <li>✓ Done-for-you setup — free for founding members</li>
+      <li>✓ No contract. Cancel anytime.</li>
+    </ul>
+    <a class="cta" href="#apply">Apply for the founding pilot</a>
+  </div>
+</div></section>
+
+<section><div class="wrap faq">
+  <h2 class="sec" style="margin-bottom:30px">Questions roofers ask</h2>
+  <details><summary>Do I need to learn new software?</summary>
+    <p>No. We set it up, connect your lead sources, and you get alerts and a simple weekly summary. If you can read a text message, you can use Lead Rescue.</p></details>
+  <details><summary>Where do my leads come from?</summary>
+    <p>Your website form, Facebook ads, and manual entry to start. Lead Rescue does not create leads — it stops the leads you already pay for from going cold. Need leads too? Ask about Growth Plus ads management.</p></details>
+  <details><summary>What about texting homeowners?</summary>
+    <p>Version one runs on instant alerts and email. SMS is added after your business completes the required US carrier registration (A2P 10DLC) — we guide you through it, and we never send marketing texts without consent.</p></details>
+  <details><summary>Is there a contract?</summary>
+    <p>No. Month-to-month, cancel anytime. Founding members keep the $49 rate as long as they stay.</p></details>
+</div></section>
+
+<div class="wrap">
+  <div class="apply" id="apply">
+    <div>
+      <h2>One saved job pays for the whole year.</h2>
+      <p>Apply for one of the 5 founding pilot spots. We will review your current lead flow and show you exactly where jobs are leaking — free, before you pay anything.</p>
+    </div>
+    <form id="applyForm">
+      <input id="fName" type="text" placeholder="Your name" required>
+      <input id="fCompany" type="text" placeholder="Roofing company" required>
+      <input id="fEmail" type="email" placeholder="Work email" required>
+      <input id="fCity" type="text" placeholder="City / State">
+      <button type="submit">Apply for founding pilot</button>
+      <div id="formmsg"></div>
+    </form>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Lead Rescue by Growth Plus · Paid ads + lead follow-up for roofing companies<br>
+  Questions? Message us: <a href="https://www.facebook.com/growthplusagency" style="color:#fff;font-weight:700">facebook.com/growthplusagency</a><br>
+  Calculator results are estimates based on your inputs, not a guarantee of revenue.<br>
+  Privacy: we only use your application details to reply about the pilot. Terms: month-to-month, cancel anytime. Refunds: if we have not started your setup, your first payment is refunded in full.
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+function calc(){
+  const leads=+$('leads').value, job=+$('job').value, miss=+$('miss').value, close=+$('close').value;
+  $('oLeads').textContent=leads;
+  $('oJob').textContent=fmt(job);
+  $('oMiss').textContent=miss+'%';
+  $('oClose').textContent=close+'%';
+  const lostJobs=leads*(miss/100)*(close/100);
+  const lostMo=lostJobs*job;
+  $('lostMo').textContent=fmt(lostMo);
+  $('lostYr').textContent='≈ '+fmt(lostMo*12)+' a year · about '+lostJobs.toFixed(1)+' jobs a month';
+  $('recover').textContent='Recovering just 30% of that = '+fmt(lostMo*0.3)+'/mo';
+}
+['leads','job','miss','close'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+$('applyForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const body='Name: '+$('fName').value+'\nCompany: '+$('fCompany').value+'\nEmail: '+$('fEmail').value+'\nCity/State: '+$('fCity').value+'\n\nI want a founding pilot spot and a free lead-flow review.';
+  window.location.href='mailto:tihangrowthpoint2@gmail.com?subject='+encodeURIComponent('Lead Rescue founding pilot application — '+$('fCompany').value)+'&body='+encodeURIComponent(body);
+  $('formmsg').textContent='Your email app should open — just press send. Prefer Messenger? facebook.com/growthplusagency';
+});
+</script>
+</body>
+</html>
