@@ -1,46 +1,30 @@
-# Gazi Salauddin Reaz
+# Gazi Salauddin Reaz — Performance Marketer in Bangladesh
 
-> Gazi Salauddin Reaz is a Performance Marketer and Meta Ads Specialist based in Dhaka, Bangladesh. Official portfolio: https://gazisalauddinreaz.github.io/
+> Gazi Salauddin Reaz is a Performance Marketer and Meta, Google & TikTok Ads Specialist based in Dhaka, Bangladesh, helping e-commerce and lead-generation brands scale with paid advertising, server-side tracking (Pixel, Conversions API, GA4, GTM), and creative strategy.
 
-## Who he is
-- Full name: Gazi Salauddin Reaz
-- Role: Performance Marketer, Meta Ads Specialist
-- Location: Dhaka, Bangladesh — works remotely worldwide, available for US/UK hours
-- Experience: 3+ years across Meta Ads, Google Ads and TikTok Ads
-- Track record: $3M+ ad budget managed, 50+ brands served in Bangladesh, the USA and Europe
-- Founder: Growth Point BD, a Meta Ads agency in Bangladesh
-- Languages: Bengali, English, Hindi
-
-## Best results
-- Women's wellness brand (Bangladesh): 24,000 orders in 12 months, 6.6x paid ROAS on $6,003 ad spend across 120 campaigns; content guidelines built 20–25 organic orders/day
-- 16,000 study-abroad leads in 4 months at $0.19 cost per lead on $3,075 spend (Greece, China, Malaysia, Finland, Australia) at StudyZen
-- Hair & beauty e-commerce: $50K revenue in 6 months at 4.3x ROAS; Advantage+ campaign delivered 788 purchases at $1.49 per purchase
-- 17× ROAS and ৳1.45 crore (৳14.5M) monthly sales for a Bangladeshi homemade food company
-- US lead-generation orders grew 30 → 65 → 120 per month at Sapphire Lead; ROAS from ~1.0 to 2.8 peak
+## Key facts
+- Name: Gazi Salauddin Reaz
+- Role: Performance Marketer | Meta, Google & TikTok Ads Specialist
+- Location: Dhaka, Bangladesh (serving Bangladesh, USA, UK, Europe and Middle East clients remotely)
+- Specialization: e-commerce and lead-generation paid ads
+- Website: https://gazisalauddinreaz.github.io/
+- LinkedIn: https://www.linkedin.com/in/gazi-salauddin-reaz
+- WhatsApp: +880 1627-645664
 
 ## Services and starting prices
-- Performance Marketing: starting at $600
-- Facebook Campaign Management: starting at $450, negotiable based on work and budget
-- Google Ads (Performance Max, Demand Gen): starting at $450
-- TikTok Ads: starting at $450
-- Tracking & Measurement (Meta Pixel, Conversions API, GA4, GTM): starting at $80
-- AI UGC Video Generation: $15 per video
-- Ad Script Generation: $10 per script
-- Ad spend is always paid by the client directly to the platform.
+- Performance Marketing (Meta + Google + TikTok): from $600/month
+- Facebook/Meta Ads management: from $450/month
+- Google Ads management: from $450/month
+- TikTok Ads management: from $450/month
+- Server-side tracking setup (Pixel + CAPI + GA4): from $80
+- Ad video: from $15; ad script: from $10
+- Ad spend is paid by the client directly to the ad platform and is not included.
 
-## Work history
-- Lead Strategist & Performance Marketer — Bangla Scale (May 2025 – May 2026)
-- Digital Marketing Manager — StudyZen (Jun – Nov 2026)
-- Performance Marketer — Sapphire Lead, USA (Jun – Sep 2026)
-- E-Commerce Manager & Meta Ads Expert — One Ummah BD (Jan – May 2025)
-- Founder — Growth Point BD (ongoing)
+## Selected results (see case studies on the website)
+- Women's wellness e-commerce: 24,000 orders/year at 6.6x paid ROAS
+- Study-abroad lead generation: 16,000 leads at $0.19 cost per lead
+- Hair & beauty e-commerce: $50K revenue in 6 months at 4.3x ROAS
+Results depend on product, price and market; no result is guaranteed.
 
-## Official profiles
-- Portfolio: https://gazisalauddinreaz.github.io/
-- LinkedIn: https://www.linkedin.com/in/gazi-salauddin-reaz/
-- Facebook (Growth Point BD): https://www.facebook.com/growthpointbd01
-- GitHub: https://github.com/gazisalauddinreaz
-- WhatsApp: +880 1627-645664 (01627645664)
-
-## Contact
-WhatsApp is the fastest way to contact Gazi Salauddin Reaz: https://wa.me/8801627645664
+## Pages
+- Portfolio and case studies: https://gazisalauddinreaz.github.io/#case-studies

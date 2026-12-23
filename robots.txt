@@ -1,26 +1,19 @@
-# robots.txt for Gazi Salauddin Reaz — https://gazisalauddinreaz.github.io/
-# Copy this file to the root of the GitHub Pages repo (next to index.html) when syncing.
-
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly welcome (GEO)
-User-agent: GPTBot
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: Google-Extended
-Allow: /
-
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Google-Extended
 Allow: /
 
-User-agent: Applebot-Extended
+User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://gazisalauddinreaz.github.io/sitemap.xml
